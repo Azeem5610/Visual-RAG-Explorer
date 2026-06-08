@@ -1,0 +1,10 @@
+streamlit==1.35.0
+psycopg2-binary
+pgvector
+sentence-transformers
+pymupdf
+openai
+python-dotenv
+numpy
+plotly
+pandas
